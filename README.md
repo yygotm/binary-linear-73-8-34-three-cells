@@ -56,6 +56,8 @@ This version was built on 2026-12-15 on the same machine from an empty output di
 
 The numbers at the end of most module names (for example `F4Diff74` or `E8TableC121`) are internal labels with no mathematical meaning. A few names contain a parameter instead, such as `Heavy71C` for the $[71,7]$ codes above.
 
+A longer written account of the argument, with links to the Lean statements it relies on, is in [PROOF.md](PROOF.md).
+
 ## Acknowledgement and role of AI
 
 I thank S. Kurz for sharing his unpublished notes (personal communication). The division of the problem into cases, and the setting of the three cases treated here, follow those notes.
