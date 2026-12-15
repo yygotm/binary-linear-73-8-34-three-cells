@@ -1,0 +1,13 @@
+import Binary73.TypeBC.Data.B1.Ents
+
+set_option maxRecDepth 200000
+set_option maxHeartbeats 0
+
+namespace Binary73.TypeBC.Data.B1
+open Model Refine Vec RowTab Replay
+
+def pf9 : Pf := (.s [(0, 4, 17), (0, 4, 18), (0, 4, 19), (0, 4, 20), (0, 4, 21), (0, 4, 22), (0, 4, 25), (0, 4, 26)] 4 16416 (.h [] 10) (.h [] 11))
+
+theorem run9 : run d ents 9 (ents.getD 9 []) pf9 = true := by decide +kernel
+
+end Binary73.TypeBC.Data.B1

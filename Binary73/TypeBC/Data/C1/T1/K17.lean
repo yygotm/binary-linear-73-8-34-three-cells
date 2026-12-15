@@ -1,0 +1,17 @@
+import Binary73.TypeBC.Data.C1.T1.Common
+
+namespace Binary73.TypeBC.Data.C1.T1
+open Model Refine Vec RowTab
+
+theorem c170 : enumF p T ms 9 7 1 374327196091588870391733126954011042145220996124673 = true := by decide +kernel
+theorem c171 : enumF p T ms 9 7 0 374327218397779916345605622479442939384250807377921 = true := by decide +kernel
+theorem c172 : enumF p T ms 10 6 4 374418450724603715107440903648130535662965705674754 = true := by decide +kernel
+theorem c173 : enumF p T ms 10 6 3 374509794582382743638638662443977618136829660237827 = true := by decide +kernel
+theorem c174 : enumF p T ms 10 6 2 374601138440161772169836421239824700610693614800900 = true := by decide +kernel
+theorem c175 : enumF p T ms 10 6 1 374692482297940800701034180035671783084557569363973 = true := by decide +kernel
+theorem c176 : enumF p T ms 10 6 0 374783826155719829232231938831518865558421523927046 = true := by decide +kernel
+theorem c177 : enumF p T ms 9 7 5 748471548324279702938934590489705377489072768946176 = true := by decide +kernel
+theorem c178 : enumF p T ms 9 7 4 748471570630470748892807086015137274728102580199424 = true := by decide +kernel
+theorem c179 : enumF p T ms 9 7 3 748471592936661794846679581540569171967132391452672 = true := by decide +kernel
+
+end Binary73.TypeBC.Data.C1.T1

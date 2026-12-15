@@ -1,0 +1,86 @@
+import Binary73.TypeBC.Data.C2.HeavyDelivery.SparsePairs
+import Binary73.TypeBC.Data.C2.D
+set_option maxRecDepth 200000
+set_option maxHeartbeats 0
+namespace Binary73.TypeBC.Data.C2
+open Binary73.TypeBC.Replay Binary73.TypeBC.Replay.Prepared
+
+namespace SharedR33
+theorem v0 : pairMask d false 13 12 0x800000000000 = 0xaa088aff44bf27e5f822000480502a22fc5fa7e0a0240aaea2ffa5f490148bf4 := sparsePair_eq d false 13 12 0x800000000000 0xaa088aff44bf27e5f822000480502a22fc5fa7e0a0240aaea2ffa5f490148bf4 [47] (by decide +kernel) (by decide +kernel)
+def p0 : Op d := Prepared.pair d false 13 12 0x800000000000 0xaa088aff44bf27e5f822000480502a22fc5fa7e0a0240aaea2ffa5f490148bf4 (by unfold pairAllowed; decide) v0
+theorem v1 : pairMask d false 13 12 0x40800000000000 = 0xaa088aff44bf27e5f822000480502a22fc5fa7e0a0240aaea2ffa5f490148bf4 := sparsePair_eq d false 13 12 0x40800000000000 0xaa088aff44bf27e5f822000480502a22fc5fa7e0a0240aaea2ffa5f490148bf4 [47, 6] (by decide +kernel) (by decide +kernel)
+def p1 : Op d := Prepared.pair d false 13 12 0x40800000000000 0xaa088aff44bf27e5f822000480502a22fc5fa7e0a0240aaea2ffa5f490148bf4 (by unfold pairAllowed; decide) v1
+theorem v2 : pairMask d false 13 12 0x40000000000000000 = 0xaa088aff44bf27e5f822000480502a22fc5fa7e0a0240aaea2ffa5f490148bf4 := sparsePair_eq d false 13 12 0x40000000000000000 0xaa088aff44bf27e5f822000480502a22fc5fa7e0a0240aaea2ffa5f490148bf4 [66] (by decide +kernel) (by decide +kernel)
+def p2 : Op d := Prepared.pair d false 13 12 0x40000000000000000 0xaa088aff44bf27e5f822000480502a22fc5fa7e0a0240aaea2ffa5f490148bf4 (by unfold pairAllowed; decide) v2
+theorem v3 : pairMask d false 13 12 0x4000000000000000000000000000400000000000000000000000000000000000 = 0xf5f77500bb40dc1bafddfffbffbffddd03b05ebf7fdffffbdfa05ebf7fff7d7f := sparsePair_eq d false 13 12 0x4000000000000000000000000000400000000000000000000000000000000000 0xf5f77500bb40dc1bafddfffbffbffddd03b05ebf7fdffffbdfa05ebf7fff7d7f [142, 111] (by decide +kernel) (by decide +kernel)
+def p3 : Op d := Prepared.pair d false 13 12 0x4000000000000000000000000000400000000000000000000000000000000000 0xf5f77500bb40dc1bafddfffbffbffddd03b05ebf7fdffffbdfa05ebf7fff7d7f (by unfold pairAllowed; decide) v3
+theorem v4 : pairMask d false 14 8 0x40000000000 = 0xabfeeeaa0176abff77fffeeeabff55ff775500bb55ffbbffff7755ff := sparsePair_eq d false 14 8 0x40000000000 0xabfeeeaa0176abff77fffeeeabff55ff775500bb55ffbbffff7755ff [42] (by decide +kernel) (by decide +kernel)
+def p4 : Op d := Prepared.pair d false 14 8 0x40000000000 0xabfeeeaa0176abff77fffeeeabff55ff775500bb55ffbbffff7755ff (by unfold pairAllowed; decide) v4
+theorem v5 : pairMask d false 14 8 0x20000000000000 = 0xabfeeeaa0176abff77fffeeeabff55ff775500bb55ffbbffff7755ff := sparsePair_eq d false 14 8 0x20000000000000 0xabfeeeaa0176abff77fffeeeabff55ff775500bb55ffbbffff7755ff [53] (by decide +kernel) (by decide +kernel)
+def p5 : Op d := Prepared.pair d false 14 8 0x20000000000000 0xabfeeeaa0176abff77fffeeeabff55ff775500bb55ffbbffff7755ff (by unfold pairAllowed; decide) v5
+theorem v6 : pairMask d false 14 8 0x20000400000000 = 0xabfeeeaa0176abff77fffeeeabff55ff775500bb55ffbbffff7755ff := sparsePair_eq d false 14 8 0x20000400000000 0xabfeeeaa0176abff77fffeeeabff55ff775500bb55ffbbffff7755ff [34, 18] (by decide +kernel) (by decide +kernel)
+def p6 : Op d := Prepared.pair d false 14 8 0x20000400000000 0xabfeeeaa0176abff77fffeeeabff55ff775500bb55ffbbffff7755ff (by unfold pairAllowed; decide) v6
+theorem v7 : pairMask d false 14 8 0x80000000000000 = 0xabfeeeaa0176abff77fffeeeabff55ff775500bb55ffbbffff7755ff := sparsePair_eq d false 14 8 0x80000000000000 0xabfeeeaa0176abff77fffeeeabff55ff775500bb55ffbbffff7755ff [55] (by decide +kernel) (by decide +kernel)
+def p7 : Op d := Prepared.pair d false 14 8 0x80000000000000 0xabfeeeaa0176abff77fffeeeabff55ff775500bb55ffbbffff7755ff (by unfold pairAllowed; decide) v7
+theorem v8 : pairMask d false 14 8 0x200000000000000 = 0xabfeeeaa0176abff77fffeeeabff55ff775500bb55ffbbffff7755ff := sparsePair_eq d false 14 8 0x200000000000000 0xabfeeeaa0176abff77fffeeeabff55ff775500bb55ffbbffff7755ff [57] (by decide +kernel) (by decide +kernel)
+def p8 : Op d := Prepared.pair d false 14 8 0x200000000000000 0xabfeeeaa0176abff77fffeeeabff55ff775500bb55ffbbffff7755ff (by unfold pairAllowed; decide) v8
+theorem v9 : pairMask d false 14 8 0x200040000000000 = 0xabfeeeaa0176abff77fffeeeabff55ff775500bb55ffbbffff7755ff := sparsePair_eq d false 14 8 0x200040000000000 0xabfeeeaa0176abff77fffeeeabff55ff775500bb55ffbbffff7755ff [42, 14] (by decide +kernel) (by decide +kernel)
+def p9 : Op d := Prepared.pair d false 14 8 0x200040000000000 0xabfeeeaa0176abff77fffeeeabff55ff775500bb55ffbbffff7755ff (by unfold pairAllowed; decide) v9
+theorem v10 : pairMask d false 14 8 0x8000000400000000 = 0xabfeeeaa0176abff77fffeeeabff55ff775500bb55ffbbffff7755ff := sparsePair_eq d false 14 8 0x8000000400000000 0xabfeeeaa0176abff77fffeeeabff55ff775500bb55ffbbffff7755ff [34, 28] (by decide +kernel) (by decide +kernel)
+def p10 : Op d := Prepared.pair d false 14 8 0x8000000400000000 0xabfeeeaa0176abff77fffeeeabff55ff775500bb55ffbbffff7755ff (by unfold pairAllowed; decide) v10
+theorem v11 : pairMask d false 14 8 0x8080000000000000 = 0xabfeeeaa0176abff77fffeeeabff55ff775500bb55ffbbffff7755ff := sparsePair_eq d false 14 8 0x8080000000000000 0xabfeeeaa0176abff77fffeeeabff55ff775500bb55ffbbffff7755ff [55, 7] (by decide +kernel) (by decide +kernel)
+def p11 : Op d := Prepared.pair d false 14 8 0x8080000000000000 0xabfeeeaa0176abff77fffeeeabff55ff775500bb55ffbbffff7755ff (by unfold pairAllowed; decide) v11
+theorem v12 : pairMask d false 14 8 0x28020000400000000 = 0xabfeeeaa0176abff77fffeeeabff55ff775500bb55ffbbffff7755ff := sparsePair_eq d false 14 8 0x28020000400000000 0xabfeeeaa0176abff77fffeeeabff55ff775500bb55ffbbffff7755ff [34, 18, 9, 1] (by decide +kernel) (by decide +kernel)
+def p12 : Op d := Prepared.pair d false 14 8 0x28020000400000000 0xabfeeeaa0176abff77fffeeeabff55ff775500bb55ffbbffff7755ff (by unfold pairAllowed; decide) v12
+theorem v13 : pairMask d false 14 8 0x80000000000000000 = 0xabfeeeaa0176abff77fffeeeabff55ff775500bb55ffbbffff7755ff := sparsePair_eq d false 14 8 0x80000000000000000 0xabfeeeaa0176abff77fffeeeabff55ff775500bb55ffbbffff7755ff [67] (by decide +kernel) (by decide +kernel)
+def p13 : Op d := Prepared.pair d false 14 8 0x80000000000000000 0xabfeeeaa0176abff77fffeeeabff55ff775500bb55ffbbffff7755ff (by unfold pairAllowed; decide) v13
+theorem v14 : pairMask d false 14 8 0x80200000000000000 = 0xabfeeeaa0176abff77fffeeeabff55ff775500bb55ffbbffff7755ff := sparsePair_eq d false 14 8 0x80200000000000000 0xabfeeeaa0176abff77fffeeeabff55ff775500bb55ffbbffff7755ff [57, 9] (by decide +kernel) (by decide +kernel)
+def p14 : Op d := Prepared.pair d false 14 8 0x80200000000000000 0xabfeeeaa0176abff77fffeeeabff55ff775500bb55ffbbffff7755ff (by unfold pairAllowed; decide) v14
+theorem v15 : pairMask d false 14 8 0x200000000000000800 = 0xabfeeeaa0176abff77fffeeeabff55ff775500bb55ffbbffff7755ff := sparsePair_eq d false 14 8 0x200000000000000800 0xabfeeeaa0176abff77fffeeeabff55ff775500bb55ffbbffff7755ff [11, 57] (by decide +kernel) (by decide +kernel)
+def p15 : Op d := Prepared.pair d false 14 8 0x200000000000000800 0xabfeeeaa0176abff77fffeeeabff55ff775500bb55ffbbffff7755ff (by unfold pairAllowed; decide) v15
+theorem v16 : pairMask d false 14 8 0x800000000000000000 = 0xabfeeeaa0176abff77fffeeeabff55ff775500bb55ffbbffff7755ff := sparsePair_eq d false 14 8 0x800000000000000000 0xabfeeeaa0176abff77fffeeeabff55ff775500bb55ffbbffff7755ff [71] (by decide +kernel) (by decide +kernel)
+def p16 : Op d := Prepared.pair d false 14 8 0x800000000000000000 0xabfeeeaa0176abff77fffeeeabff55ff775500bb55ffbbffff7755ff (by unfold pairAllowed; decide) v16
+theorem v17 : pairMask d false 14 8 0x800000040000000000 = 0xabfeeeaa0176abff77fffeeeabff55ff775500bb55ffbbffff7755ff := sparsePair_eq d false 14 8 0x800000040000000000 0xabfeeeaa0176abff77fffeeeabff55ff775500bb55ffbbffff7755ff [42, 28] (by decide +kernel) (by decide +kernel)
+def p17 : Op d := Prepared.pair d false 14 8 0x800000040000000000 0xabfeeeaa0176abff77fffeeeabff55ff775500bb55ffbbffff7755ff (by unfold pairAllowed; decide) v17
+theorem v18 : pairMask d false 14 8 0x402000020000000000800 = 0xabfeeeaa0176abff77fffeeeabff55ff775500bb55ffbbffff7755ff := sparsePair_eq d false 14 8 0x402000020000000000800 0xabfeeeaa0176abff77fffeeeabff55ff775500bb55ffbbffff7755ff [11, 41, 19, 8] (by decide +kernel) (by decide +kernel)
+def p18 : Op d := Prepared.pair d false 14 8 0x402000020000000000800 0xabfeeeaa0176abff77fffeeeabff55ff775500bb55ffbbffff7755ff (by unfold pairAllowed; decide) v18
+theorem v19 : pairMask d false 14 8 0x20000002200020000400000820 = 0xabfeeeaa0176abff77fffeeeabff55ff775500bb55ffbbffff7755ff := sparsePair_eq d false 14 8 0x20000002200020000400000820 0xabfeeeaa0176abff77fffeeeabff55ff775500bb55ffbbffff7755ff [5, 5, 22, 18, 15, 3, 27] (by decide +kernel) (by decide +kernel)
+def p19 : Op d := Prepared.pair d false 14 8 0x20000002200020000400000820 0xabfeeeaa0176abff77fffeeeabff55ff775500bb55ffbbffff7755ff (by unfold pairAllowed; decide) v19
+theorem v20 : pairMask d false 14 8 0x40000000000040000000000000 = 0x1ff55ddffffbbff55ba0155ddff55ffaaeeffffddffaadd00aaeeffaa := sparsePair_eq d false 14 8 0x40000000000040000000000000 0x1ff55ddffffbbff55ba0155ddff55ffaaeeffffddffaadd00aaeeffaa [54, 47] (by decide +kernel) (by decide +kernel)
+def p20 : Op d := Prepared.pair d false 14 8 0x40000000000040000000000000 0x1ff55ddffffbbff55ba0155ddff55ffaaeeffffddffaadd00aaeeffaa (by unfold pairAllowed; decide) v20
+theorem v21 : pairMask d false 14 8 0x8000000000000040800000000000 = 0x1ff55ddffffbbff55ba0155ddff55ffaaeeffffddffaadd00aaeeffaa := sparsePair_eq d false 14 8 0x8000000000000040800000000000 0x1ff55ddffffbbff55ba0155ddff55ffaaeeffffddffaadd00aaeeffaa [47, 6, 56] (by decide +kernel) (by decide +kernel)
+def p21 : Op d := Prepared.pair d false 14 8 0x8000000000000040800000000000 0x1ff55ddffffbbff55ba0155ddff55ffaaeeffffddffaadd00aaeeffaa (by unfold pairAllowed; decide) v21
+theorem v22 : pairMask d false 14 8 0x80000000080000000020000000000040100 = 0xabfeeeaa0176abff77fffeeeabff55ff775500bb55ffbbffff7755ff := sparsePair_eq d false 14 8 0x80000000080000000020000000000040100 0xabfeeeaa0176abff77fffeeeabff55ff775500bb55ffbbffff7755ff [8, 9, 46, 37, 35] (by decide +kernel) (by decide +kernel)
+def p22 : Op d := Prepared.pair d false 14 8 0x80000000080000000020000000000040100 0xabfeeeaa0176abff77fffeeeabff55ff775500bb55ffbbffff7755ff (by unfold pairAllowed; decide) v22
+theorem v23 : pairMask d false 14 8 0x200000000000200000000000000000080200000000000000 = 0xabfeeeaa0176abff77fffeeeabff55ff775500bb55ffbbffff7755ff := sparsePair_eq d false 14 8 0x200000000000200000000000000000080200000000000000 0xabfeeeaa0176abff77fffeeeabff55ff775500bb55ffbbffff7755ff [57, 9, 73, 47] (by decide +kernel) (by decide +kernel)
+def p23 : Op d := Prepared.pair d false 14 8 0x200000000000200000000000000000080200000000000000 0xabfeeeaa0176abff77fffeeeabff55ff775500bb55ffbbffff7755ff (by unfold pairAllowed; decide) v23
+theorem v24 : pairMask d false 14 8 0x400000000000000000000000000000000000000000000000 = 0x1ff55ddffffbbff55ba0155ddff55ffaaeeffffddffaadd00aaeeffaa := sparsePair_eq d false 14 8 0x400000000000000000000000000000000000000000000000 0x1ff55ddffffbbff55ba0155ddff55ffaaeeffffddffaadd00aaeeffaa [190] (by decide +kernel) (by decide +kernel)
+def p24 : Op d := Prepared.pair d false 14 8 0x400000000000000000000000000000000000000000000000 0x1ff55ddffffbbff55ba0155ddff55ffaaeeffffddffaadd00aaeeffaa (by unfold pairAllowed; decide) v24
+theorem v25 : pairMask d false 14 8 0x2000000000000000000000000000000000000400000400000000000000000000 = 0xabfeeeaa0176abff77fffeeeabff55ff775500bb55ffbbffff7755ff := sparsePair_eq d false 14 8 0x2000000000000000000000000000000000000400000400000000000000000000 0xabfeeeaa0176abff77fffeeeabff55ff775500bb55ffbbffff7755ff [82, 23, 146] (by decide +kernel) (by decide +kernel)
+def p25 : Op d := Prepared.pair d false 14 8 0x2000000000000000000000000000000000000400000400000000000000000000 0xabfeeeaa0176abff77fffeeeabff55ff775500bb55ffbbffff7755ff (by unfold pairAllowed; decide) v25
+theorem v26 : pairMask d false 14 11 0x10000 = 0xabfeeeaa0176abff77fffeeeabff55ff775500bb55ffbbffff7755ff := sparsePair_eq d false 14 11 0x10000 0xabfeeeaa0176abff77fffeeeabff55ff775500bb55ffbbffff7755ff [16] (by decide +kernel) (by decide +kernel)
+def p26 : Op d := Prepared.pair d false 14 11 0x10000 0xabfeeeaa0176abff77fffeeeabff55ff775500bb55ffbbffff7755ff (by unfold pairAllowed; decide) v26
+theorem v27 : pairMask d false 14 11 0x10001 = 0xabfeeeaa0176abff77fffeeeabff55ff775500bb55ffbbffff7755ff := sparsePair_eq d false 14 11 0x10001 0xabfeeeaa0176abff77fffeeeabff55ff775500bb55ffbbffff7755ff [0, 15] (by decide +kernel) (by decide +kernel)
+def p27 : Op d := Prepared.pair d false 14 11 0x10001 0xabfeeeaa0176abff77fffeeeabff55ff775500bb55ffbbffff7755ff (by unfold pairAllowed; decide) v27
+theorem v28 : pairMask d false 14 11 0x400000 = 0xabfeeeaa0176abff77fffeeeabff55ff775500bb55ffbbffff7755ff := sparsePair_eq d false 14 11 0x400000 0xabfeeeaa0176abff77fffeeeabff55ff775500bb55ffbbffff7755ff [22] (by decide +kernel) (by decide +kernel)
+def p28 : Op d := Prepared.pair d false 14 11 0x400000 0xabfeeeaa0176abff77fffeeeabff55ff775500bb55ffbbffff7755ff (by unfold pairAllowed; decide) v28
+theorem v29 : pairMask d false 14 11 0x400001 = 0xabfeeeaa0176abff77fffeeeabff55ff775500bb55ffbbffff7755ff := sparsePair_eq d false 14 11 0x400001 0xabfeeeaa0176abff77fffeeeabff55ff775500bb55ffbbffff7755ff [0, 21] (by decide +kernel) (by decide +kernel)
+def p29 : Op d := Prepared.pair d false 14 11 0x400001 0xabfeeeaa0176abff77fffeeeabff55ff775500bb55ffbbffff7755ff (by unfold pairAllowed; decide) v29
+theorem v30 : pairMask d false 14 11 0x410000 = 0xabfeeeaa0176abff77fffeeeabff55ff775500bb55ffbbffff7755ff := sparsePair_eq d false 14 11 0x410000 0xabfeeeaa0176abff77fffeeeabff55ff775500bb55ffbbffff7755ff [16, 5] (by decide +kernel) (by decide +kernel)
+def p30 : Op d := Prepared.pair d false 14 11 0x410000 0xabfeeeaa0176abff77fffeeeabff55ff775500bb55ffbbffff7755ff (by unfold pairAllowed; decide) v30
+theorem v31 : pairMask d false 14 11 0x200000000 = 0xabfeeeaa0176abff77fffeeeabff55ff775500bb55ffbbffff7755ff := sparsePair_eq d false 14 11 0x200000000 0xabfeeeaa0176abff77fffeeeabff55ff775500bb55ffbbffff7755ff [33] (by decide +kernel) (by decide +kernel)
+def p31 : Op d := Prepared.pair d false 14 11 0x200000000 0xabfeeeaa0176abff77fffeeeabff55ff775500bb55ffbbffff7755ff (by unfold pairAllowed; decide) v31
+theorem v32 : pairMask d false 14 11 0x208000000 = 0xabfeeeaa0176abff77fffeeeabff55ff775500bb55ffbbffff7755ff := sparsePair_eq d false 14 11 0x208000000 0xabfeeeaa0176abff77fffeeeabff55ff775500bb55ffbbffff7755ff [27, 5] (by decide +kernel) (by decide +kernel)
+def p32 : Op d := Prepared.pair d false 14 11 0x208000000 0xabfeeeaa0176abff77fffeeeabff55ff775500bb55ffbbffff7755ff (by unfold pairAllowed; decide) v32
+theorem v33 : pairMask d false 14 11 0x800000000000 = 0x1ff55ddffffbbff55ba0155ddff55ffaaeeffffddffaadd00aaeeffaa := sparsePair_eq d false 14 11 0x800000000000 0x1ff55ddffffbbff55ba0155ddff55ffaaeeffffddffaadd00aaeeffaa [47] (by decide +kernel) (by decide +kernel)
+def p33 : Op d := Prepared.pair d false 14 11 0x800000000000 0x1ff55ddffffbbff55ba0155ddff55ffaaeeffffddffaadd00aaeeffaa (by unfold pairAllowed; decide) v33
+theorem v34 : pairMask d false 14 11 0x1000000000000 = 0x1ff55ddffffbbff55ba0155ddff55ffaaeeffffddffaadd00aaeeffaa := sparsePair_eq d false 14 11 0x1000000000000 0x1ff55ddffffbbff55ba0155ddff55ffaaeeffffddffaadd00aaeeffaa [48] (by decide +kernel) (by decide +kernel)
+def p34 : Op d := Prepared.pair d false 14 11 0x1000000000000 0x1ff55ddffffbbff55ba0155ddff55ffaaeeffffddffaadd00aaeeffaa (by unfold pairAllowed; decide) v34
+theorem v35 : pairMask d false 14 11 0x40000000000000 = 0x1ff55ddffffbbff55ba0155ddff55ffaaeeffffddffaadd00aaeeffaa := sparsePair_eq d false 14 11 0x40000000000000 0x1ff55ddffffbbff55ba0155ddff55ffaaeeffffddffaadd00aaeeffaa [54] (by decide +kernel) (by decide +kernel)
+def p35 : Op d := Prepared.pair d false 14 11 0x40000000000000 0x1ff55ddffffbbff55ba0155ddff55ffaaeeffffddffaadd00aaeeffaa (by unfold pairAllowed; decide) v35
+theorem v36 : pairMask d false 14 11 0x40800000000000 = 0x1ff55ddffffbbff55ba0155ddff55ffaaeeffffddffaadd00aaeeffaa := sparsePair_eq d false 14 11 0x40800000000000 0x1ff55ddffffbbff55ba0155ddff55ffaaeeffffddffaadd00aaeeffaa [47, 6] (by decide +kernel) (by decide +kernel)
+def p36 : Op d := Prepared.pair d false 14 11 0x40800000000000 0x1ff55ddffffbbff55ba0155ddff55ffaaeeffffddffaadd00aaeeffaa (by unfold pairAllowed; decide) v36
+theorem v37 : pairMask d false 14 11 0x4000000800000000 = 0xabfeeeaa0176abff77fffeeeabff55ff775500bb55ffbbffff7755ff := sparsePair_eq d false 14 11 0x4000000800000000 0xabfeeeaa0176abff77fffeeeabff55ff775500bb55ffbbffff7755ff [35, 26] (by decide +kernel) (by decide +kernel)
+def p37 : Op d := Prepared.pair d false 14 11 0x4000000800000000 0xabfeeeaa0176abff77fffeeeabff55ff775500bb55ffbbffff7755ff (by unfold pairAllowed; decide) v37
+end SharedR33
+end Binary73.TypeBC.Data.C2

@@ -1,0 +1,13 @@
+import Binary73.TypeBC.Data.C1.Ents
+
+set_option maxRecDepth 200000
+set_option maxHeartbeats 0
+
+namespace Binary73.TypeBC.Data.C1
+open Model Refine Vec RowTab Replay
+
+def pf258 : Pf := (.s [(0, 1, 18), (0, 1, 24)] 1 250955791548262698473378860882956310803996839486471945122765208140181204389612367896 (.h [] 259) (.h [] 279))
+
+theorem run258 : run d ents 258 (ents.getD 258 []) pf258 = true := by decide +kernel
+
+end Binary73.TypeBC.Data.C1
