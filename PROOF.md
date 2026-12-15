@@ -1,6 +1,6 @@
 # Three cases of the binary linear $`[73,8,34]`$ problem
 
-**Theorem.** Let $`C\leq\mathbb F_2^{73}`$ be a binary linear code of dimension $`8`$, with all weights even and minimum distance at least $`34`$. Suppose that $`C`$ contains a flag $`V_1<V_2<V_3<V_4=U`$, with $`\dim V_i=i`$ and support sizes $`34,51,60,65`$. The *outer coordinates* are the eight coordinates outside $`\operatorname{supp}(U)`$. Write $`w(x)`$ for Hamming weight and $`\delta(C)`$ for the number of words of weight divisible by $`4`$, including zero. If $`\delta(C)=144`$ and no word has exactly three ones on the outer coordinates, such a code cannot exist.
+**Theorem.** Let $`C\leq\mathbb F_2^{73}`$ be a binary linear code of dimension $`8`$, with all weights even and minimum distance at least $`34`$. Suppose that $`C`$ contains a flag $`V_1<V_2<V_3<V_4=U`$, with $`\dim V_i=i`$ and support sizes $`34,51,60,65`$. The *outer coordinates* are the eight coordinates outside $`\mathrm{supp}(U)`$. Write $`w(x)`$ for Hamming weight and $`\delta(C)`$ for the number of words of weight divisible by $`4`$, including zero. If $`\delta(C)=144`$ and no word has exactly three ones on the outer coordinates, such a code cannot exist.
 
 The flag is a hypothesis, and the theorem concerns these three cases only. It is [`Binary73.ThreeCells.excludes_flag_cell`][lean-top] in [the published Lean development][rev]. The Lean links in this document point to commit `e9c5871`, whose Lean sources are unchanged by the addition of this document and its README link. We use the flag to identify the three possibilities for $`U`$ and bound the outer weights. The heavy-word lemma then gives projectivity, which fixes the eight outer column labels. The remaining argument treats type A by restrictions to groups of five coordinates and types B and C by finite column models.
 
@@ -8,7 +8,7 @@ The algebra below explains the reductions. Where a statement is supplied by a Le
 
 ## 1. What the flag gives
 
-Each of the 65 coordinates of $`\operatorname{supp}(U)`$ is 1 on eight words of $`U`$. For $`u\ne0`$ write $`w(u)=34+2t(u)`$, and set $`t(0)=0`$. Thus $`\sum_{u\in U}t(u)=(520-15\cdot34)/2=5`$. For $`\lambda\ne0`$ in the dual space $`U^\vee`$, let $`m_\lambda`$ count the coordinates whose restriction to $`U`$ is $`\lambda`$. Character orthogonality gives
+Each of the 65 coordinates of $`\mathrm{supp}(U)`$ is 1 on eight words of $`U`$. For $`u\ne0`$ write $`w(u)=34+2t(u)`$, and set $`t(0)=0`$. Thus $`\sum_{u\in U}t(u)=(520-15\cdot34)/2=5`$. For $`\lambda\ne0`$ in the dual space $`U^\vee`$, let $`m_\lambda`$ count the coordinates whose restriction to $`U`$ is $`\lambda`$. Character orthogonality gives
 
 ~~~math
   8m_\lambda=\sum_{\lambda(u)=1}w(u)-\sum_{\lambda(u)=0}w(u),
@@ -23,9 +23,9 @@ Integrality implies that the words with odd $`t(u)`$ sum to zero. In particular,
 | B | $`34^{11},36^3,38^1`$ |
 | C | $`34^{10},36^5`$ |
 
-This is [`Binary73.ThreeCells.types_of_flag`][lean-types]. We use the quadratic form $`q(x)=w(x)/2\bmod 2`$ and its polar form $`\beta(x,y)=x\cdot y`$. Put $`R_C=\operatorname{rad}(\beta|_C)`$. The character sum is $`G=\sum_{x\in C}(-1)^{q(x)}=32`$. Squaring and grouping by $`x+y`$ gives $`G^2=256\sum_{r\in R_C}(-1)^{q(r)}`$. The restriction of $`q`$ to $`R_C`$ is linear, so it must vanish and $`\dim R_C=2`$. See [`Binary73.TypeBC.qrad`][lean-qrad] and [`Binary73.TypeBC.card_rad`][lean-cardrad].
+This is [`Binary73.ThreeCells.types_of_flag`][lean-types]. We use the quadratic form $`q(x)=w(x)/2\bmod 2`$ and its polar form $`\beta(x,y)=x\cdot y`$. Put $`R_C=\mathrm{rad}(\beta|_C)`$. The character sum is $`G=\sum_{x\in C}(-1)^{q(x)}=32`$. Squaring and grouping by $`x+y`$ gives $`G^2=256\sum_{r\in R_C}(-1)^{q(r)}`$. The restriction of $`q`$ to $`R_C`$ is linear, so it must vanish and $`\dim R_C=2`$. See [`Binary73.TypeBC.qrad`][lean-qrad] and [`Binary73.TypeBC.card_rad`][lean-cardrad].
 
-Set $`V_0=0`$ and let $`b_i(x)`$ be the weight off $`\operatorname{supp}(V_i)`$. If $`a\in V_{i+1}\setminus V_i`$ and $`x\notin V_{i+1}`$, then $`x`$ and $`x+a`$ are outside $`V_i`$. On the $`|\operatorname{supp}(V_{i+1})\setminus\operatorname{supp}(V_i)|`$ new coordinates exactly one of them is 1. On the remaining outer coordinates they agree. Thus $`b_i(x)+b_i(x+a)`$ is the support increment plus $`2b_{i+1}(x)`$. The increments $`34,17,9,5`$ give the successive lower bounds $`34,17,9,5,3`$. The hypothesis raises the last bound to $`4`$ for every word outside $`U`$. A zero column would be outer, in which case the total number of outer ones across $`C`$ would be at most $`7\cdot128=896`$. There are 240 words outside $`U`$, contributing at least $`240\cdot4=960`$. Thus there is no zero column. See [`Binary73.TypeBC.Bridge.outer_ge4`][lean-outerge] and [`Binary73.ThreeCells.full_of_parentCore`][lean-full].
+Set $`V_0=0`$ and let $`b_i(x)`$ be the weight off $`\mathrm{supp}(V_i)`$. If $`a\in V_{i+1}\setminus V_i`$ and $`x\notin V_{i+1}`$, then $`x`$ and $`x+a`$ are outside $`V_i`$. On the $`|\mathrm{supp}(V_{i+1})\setminus\mathrm{supp}(V_i)|`$ new coordinates exactly one of them is 1. On the remaining outer coordinates they agree. Thus $`b_i(x)+b_i(x+a)`$ is the support increment plus $`2b_{i+1}(x)`$. The increments $`34,17,9,5`$ give the successive lower bounds $`34,17,9,5,3`$. The hypothesis raises the last bound to $`4`$ for every word outside $`U`$. A zero column would be outer, in which case the total number of outer ones across $`C`$ would be at most $`7\cdot128=896`$. There are 240 words outside $`U`$, contributing at least $`240\cdot4=960`$. Thus there is no zero column. See [`Binary73.TypeBC.Bridge.outer_ge4`][lean-outerge] and [`Binary73.ThreeCells.full_of_parentCore`][lean-full].
 
 ## 2. Projectivity and the outer labels
 
